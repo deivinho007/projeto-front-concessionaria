@@ -4,7 +4,7 @@ export default function Topo() {
         <header>
             <div>
                 <picture>
-                    <a hfref=""><img src="./logo.png" alt="Logo da Concessionária"></img></a>
+                    <a hfref=""><img src="./logoo.png" alt="Logo da Concessionária"></img></a>
                 </picture>
 
                 <nav>
