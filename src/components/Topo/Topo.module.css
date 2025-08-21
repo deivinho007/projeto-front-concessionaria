@@ -1,0 +1,68 @@
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 100px;
+    background-color: #f7eded;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    width: 100%; 
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+
+.topo picture {
+display: flex;
+height: 100px;
+}
+
+
+.topo nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+
+.topo nav a {
+    text-transform: uppercase;
+    font-weight: bold;
+    color: rgb(255, 0, 0);
+    position: relative;
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+
+.topo nav a:hover {
+    background-color: #f8f8f8;
+    color: #f30909;
+    border-radius: 5px;
+}
+
+
+/*Responsividade*/
+@media (max-width: 768px) {
+    .topo {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+    }
+
+
+    .topo picture {
+        max-width: 80px;
+        margin-bottom: 0;
+    }
+
+
+    .topo nav a {
+        font-size: 12px;
+    }
+}
+

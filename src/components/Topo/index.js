@@ -1,18 +1,17 @@
+import estilos from './Topo.module.css'
 
 export default function Topo() {
     return(
         <header>
-            <div>
+            <div className={estilos.topo}>
                 <picture>
-                    <a hfref=""><img src="./logoo.png" alt="Logo da Concessionária"></img></a>
+                <img src="./logoo.png" alt="Logo da Concessionária"></img>
                 </picture>
 
                 <nav>
-                    <ul>
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/sobre">Sobre</a></li>
-                        <li><a href="/contato">Contato</a></li>
-                    </ul>
+                        <a href="#produtos">Carros</a>
+                        <a href="/sobre">Sobre</a>
+                        <a href="/contato">Contato</a>
                 </nav>
             </div>
         </header>
