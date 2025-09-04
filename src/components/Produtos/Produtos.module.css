@@ -14,13 +14,14 @@
     font-size: 3.5 rem;
     margin-bottom: 25px;
     font-weight: 500;
-    color:black;
+    color:rgb(0, 0, 0);
 }
 
 .titulos p {
     font-size: 1.1rem;
-    color: rgb(105, 22, 22);
+    color: rgb(0, 0, 0);
     margin-top: 25px;
+  
 }  
 
 .carro_img{
@@ -58,14 +59,14 @@
 
 .card_carros:hover{
     border: 1px solid rgb(80, 80, 80);
-    box-shadow: 0 4px 8px rgba(133, 133, 133, 0.1);
+    box-shadow: 0 4px 8px rgba(15, 11, 11, 0.1);
 }
 
  .card_carros h3{
     font-size: 1.4rem;
     margin-bottom: 10px;
     font-weight: 600;
-    color: rgb(105, 22, 22);
+    color: rgb(0, 0, 0);
  }
 
  .card_carros.preco{

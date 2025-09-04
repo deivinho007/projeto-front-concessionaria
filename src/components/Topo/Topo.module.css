@@ -3,7 +3,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 10px 100px;
-    background-color: #f7eded;
+    background-color: #ffffff;
     position: fixed;
     top: 0;
     left: 0;
@@ -12,6 +12,7 @@
     width: 100%; 
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
+    border-bottom: 2px solid rgb(116, 51, 51);
 }
 
 

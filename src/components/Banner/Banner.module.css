@@ -13,6 +13,7 @@
     font-family: 'Libre Baskerville', serif;
     position: relative;
     overflow: hidden;
+    filter: brightness(70%) contrast(120%);
 }
 
 
@@ -42,7 +43,7 @@
 
 .texto h2 {
     font-size: 46px;
-    color:#9c0a2e;
+    color:#ff0800;
     margin-bottom: 10px;
     font-family: "Libre Barskeville", serif;
 }
@@ -50,7 +51,7 @@
 
 .texto h1 {
     font-size: 65px;
-    color: #f7285c;
+    color: #ff0000;
 }
 
 
